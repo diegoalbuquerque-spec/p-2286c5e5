@@ -437,15 +437,15 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 
     <div class="note">
       <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6v4.2M8 11.2v.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 06/12/2026 16h34. São 1911 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
+      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 07/12/2026 21h53. São 1953 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
     </div>
 
     <div class="filters">
       <div class="ctl range">
         <span class="k">Período</span>
-        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-03" value="2026-06-26">
+        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-07" value="2026-06-26">
         <span class="dash">–</span>
-        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-03" value="2026-12-03">
+        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-07" value="2026-12-07">
       </div>
       <div class="ctl">
         <span class="k">Retorno</span>
@@ -593,7 +593,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 (function () {
   "use strict";
 
-  var TODAY = "2026-12-06";
+  var TODAY = "2026-12-07";
   var ROWS = [
     { d: "2026-06-26", sol: "Diego Albuquerque", totvs: "123456", forn: "", prot: "1782516457", comp: "Sim", valor: 1256, ret: "Incorreto", venc: null },
     { d: "2026-06-30", sol: "Rafaella Rodrigues", totvs: "2222222", forn: "", prot: "1782827638", comp: "Sim", valor: 42556.2, ret: "Correto", venc: null },
@@ -2093,6 +2093,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-11-09", sol: "Jonathan", totvs: "1822", forn: "Mercado Pago", prot: "1794246196", comp: "Não", valor: 785.17, ret: "Correto", venc: "2026-11-11" },
     { d: "2026-11-09", sol: "Jonathan", totvs: "1682", forn: "Thaise Nobre", prot: "1794248105", comp: "Sim", valor: 4400, ret: "Correto", venc: "2026-11-11" },
     { d: "2026-11-09", sol: "Jonathan", totvs: "1825", forn: "Thaise Nobre", prot: "1794248347", comp: "Sim", valor: 2200, ret: "Correto", venc: "2026-12-01" },
+    { d: "2026-11-09", sol: "Amanda Chagas", totvs: "1826", forn: "EMITEAI", prot: "1794248908", comp: "Sim", valor: 40000, ret: "Correto", venc: "2026-11-10" },
     { d: "2026-11-09", sol: "Amanda Chagas", totvs: "1217", forn: "TOTVS", prot: "1794249234", comp: "Sim", valor: 515.35, ret: "Correto", venc: "2026-11-16" },
     { d: "2026-11-09", sol: "Amanda Chagas", totvs: "1221", forn: "TOTVS", prot: "1794249408", comp: "Sim", valor: 4526.1, ret: "Correto", venc: "2026-11-16" },
     { d: "2026-11-09", sol: "Jonathan", totvs: "1807", forn: "Guilherme Henrique", prot: "1794249726", comp: "Não", valor: 5540, ret: "Correto", venc: "2026-11-12" },
@@ -2388,6 +2389,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-11-26", sol: "Jonathan", totvs: "1315", forn: "OOPS internet", prot: "1795693139", comp: "Não", valor: 99.9, ret: "Correto", venc: "2026-11-30" },
     { d: "2026-11-26", sol: "Jonathan", totvs: "877", forn: "Equatorial", prot: "1795693343", comp: "Não", valor: 446.72, ret: "Correto", venc: "2026-11-30" },
     { d: "2026-11-26", sol: "David Casal", totvs: "256", forn: "SAAE", prot: "1795696665", comp: "Sim", valor: 397.8, ret: "Correto", venc: "2026-11-30" },
+    { d: "2026-11-26", sol: "David Casal", totvs: "211", forn: "CEMIG DISTRIBUICAO S.A", prot: "1795696933", comp: "Sim", valor: 133.5, ret: "Correto", venc: "2026-12-10" },
     { d: "2026-11-26", sol: "Fernanda Eusebio", totvs: "1992", forn: "DEEL", prot: "1795696948", comp: "Não", valor: 226470.03, ret: "Correto", venc: "2026-11-27" },
     { d: "2026-11-26", sol: "David Casal", totvs: "1648", forn: "DME DISTRIBUICAO S.A. - DMED", prot: "1795698192", comp: "Sim", valor: 250.73, ret: "Correto", venc: "2026-11-30" },
     { d: "2026-11-26", sol: "David Casal", totvs: "240", forn: "COMPANHIA DE SANEAMENTO MUNICIPAL - CESAMA", prot: "1795698736", comp: "Sim", valor: 137.89, ret: "Correto", venc: "2026-12-01" },
@@ -2505,7 +2507,47 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-03", sol: "Jonathan", totvs: "277", forn: "Valenet", prot: "1796323602", comp: "Não", valor: 149.9, ret: "Correto", venc: "2026-12-04" },
     { d: "2026-12-03", sol: "Jonathan", totvs: "752", forn: "Valenet", prot: "1796323704", comp: "Não", valor: 109.9, ret: "Incorreto", venc: "2026-12-04" },
     { d: "2026-12-03", sol: "Jonathan", totvs: "752", forn: "ValeNet", prot: "1796323750", comp: "Não", valor: 109.9, ret: "Correto", venc: "2026-12-10" },
-    { d: "2026-12-03", sol: "Jonathan", totvs: "290", forn: "Nio Internet", prot: "1796325168", comp: "Não", valor: 119.9, ret: "Correto", venc: "2026-12-08" }
+    { d: "2026-12-03", sol: "Jonathan", totvs: "290", forn: "Nio Internet", prot: "1796325168", comp: "Não", valor: 119.9, ret: "Correto", venc: "2026-12-08" },
+    { d: "2026-12-03", sol: "Jonathan", totvs: "257", forn: "Copasa", prot: "1796326989", comp: "Não", valor: 114.5, ret: "Correto", venc: "2026-12-08" },
+    { d: "2026-12-03", sol: "Jonathan", totvs: "257", forn: "Copasa", prot: "1796327270", comp: "Não", valor: 121.42, ret: "Correto", venc: "2026-12-08" },
+    { d: "2026-12-03", sol: "Jonathan", totvs: "257", forn: "Copasa", prot: "1796327312", comp: "Não", valor: 102.67, ret: "Correto", venc: "2026-12-08" },
+    { d: "2026-12-03", sol: "Jonathan", totvs: "257", forn: "Copasa", prot: "1796327377", comp: "Não", valor: 163.1, ret: "Correto", venc: "2026-12-09" },
+    { d: "2026-12-03", sol: "Vitor Miranda", totvs: "2052", forn: "GERTRAN CONSULTORIA LTDA", prot: "1796335920", comp: "Não", valor: 661.24, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-03", sol: "Vitor Miranda", totvs: "2053", forn: "Gertran Consultoria LTDA - EPP", prot: "1796336084", comp: "Não", valor: 906.62, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-04", sol: "Fernanda Eusebio", totvs: "2069", forn: "CONTA SIMPLES", prot: "1796390097", comp: "Não", valor: 27800, ret: "Correto", venc: "2026-12-07" },
+    { d: "2026-12-04", sol: "Jonathan", totvs: "939", forn: "Forte Heithor", prot: "1796394457", comp: "Não", valor: 16000, ret: "Correto", venc: "2026-12-09" },
+    { d: "2026-12-04", sol: "Jonathan", totvs: "868", forn: "Limpidus", prot: "1796394758", comp: "Não", valor: 6126.2, ret: "Correto", venc: "2026-12-08" },
+    { d: "2026-12-04", sol: "Jonathan", totvs: "1615", forn: "Direct Paper", prot: "1796394876", comp: "Não", valor: 3952.5, ret: "Correto", venc: "2026-12-07" },
+    { d: "2026-12-04", sol: "Jonathan", totvs: "184", forn: "ALL ASSESSORIA", prot: "1796407363", comp: "Não", valor: 34527.9, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-04", sol: "Jonathan", totvs: "1103", forn: "CEMIG", prot: "1796407539", comp: "Não", valor: 331.93, ret: "Incorreto", venc: "2026-12-11" },
+    { d: "2026-12-04", sol: "Jonathan", totvs: "1836", forn: "Casa do Construtor", prot: "1796407746", comp: "Não", valor: 1099.93, ret: "Correto", venc: "2026-12-08" },
+    { d: "2026-12-04", sol: "Amanda Chagas", totvs: "2076", forn: "PREFEITURA DE JUIZ DE FORA", prot: "1796416707", comp: "Sim", valor: 101482.15, ret: "Correto", venc: "2026-12-07" },
+    { d: "2026-12-07", sol: "Márcio Seixas", totvs: "2077", forn: "SMC IT Inovação e Tecnologia Ltda.", prot: "1796643664", comp: "Não", valor: 12958.98, ret: "Correto", venc: "2026-12-09" },
+    { d: "2026-12-07", sol: "Márcio Seixas", totvs: "2081", forn: "IDWALL TECNOLOGIA LTDA", prot: "1796644931", comp: "Não", valor: 20100, ret: "Correto", venc: "2026-12-11" },
+    { d: "2026-12-07", sol: "David Casal", totvs: "216", forn: "CEMIG DISTRIBUICAO S.A", prot: "1796646769", comp: "Sim", valor: 116.27, ret: "Incorreto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "David Casal", totvs: "192", forn: "CEMIG DISTRIBUICAO S.A", prot: "1796646948", comp: "Sim", valor: 980.5, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "David Casal", totvs: "180", forn: "Imobiliária Continental Ltda", prot: "1796647463", comp: "Sim", valor: 5016.59, ret: "Correto", venc: "2026-12-14" },
+    { d: "2026-12-07", sol: "David Casal", totvs: "2028", forn: "BRASPRESS TRANSPORTES URGENTES LTDA", prot: "1796652004", comp: "Sim", valor: 1273.88, ret: "Correto", venc: "2026-12-21" },
+    { d: "2026-12-07", sol: "David Casal", totvs: "381", forn: "VERO S.A.", prot: "1796652763", comp: "Sim", valor: 142, ret: "Incorreto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "Jaqueline Tomaz", totvs: "2087", forn: "caixa economica", prot: "1796653657", comp: "Não", valor: 203455.35, ret: "Correto", venc: "2026-12-18" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2059", forn: "TMF", prot: "1796653870", comp: "Sim", valor: 20276.95, ret: "Correto", venc: "2026-12-18" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2060", forn: "TMF", prot: "1796654451", comp: "Sim", valor: 4563.38, ret: "Correto", venc: "2026-12-18" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2064", forn: "VOSTOCK", prot: "1796654931", comp: "Sim", valor: 13679.1, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2065", forn: "CONTA AZUL", prot: "1796655410", comp: "Sim", valor: 1274.79, ret: "Correto", venc: "2026-12-09" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2066", forn: "REVIZIA", prot: "1796655539", comp: "Sim", valor: 4000, ret: "Correto", venc: "2026-12-25" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2078", forn: "MUNICIPIO CARUARU", prot: "1796655750", comp: "Sim", valor: 53140.25, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2079", forn: "MUNICIPIO DE UBERLÂNDIA", prot: "1796655935", comp: "Sim", valor: 50455.89, ret: "Correto", venc: "2026-12-15" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2080", forn: "MUNICIPIO DE MACEIO", prot: "1796656086", comp: "Sim", valor: 320920.7, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2082", forn: "MUNICIPIO DE DIAMANTINA", prot: "1796656221", comp: "Sim", valor: 1104.18, ret: "Correto", venc: "2026-12-11" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2083", forn: "SEFAZ MINAS GERAIS", prot: "1796656380", comp: "Sim", valor: 2222.93, ret: "Correto", venc: "2026-12-08" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2084", forn: "SEFAZ MINAS GERAIS", prot: "1796656588", comp: "Sim", valor: 952.68, ret: "Correto", venc: "2026-12-08" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2085", forn: "SEFAZ MINAS GERAIS", prot: "1796656763", comp: "Sim", valor: 8689.53, ret: "Correto", venc: "2026-12-09" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2086", forn: "SEFAZ MINAS GERAIS", prot: "1796656908", comp: "Sim", valor: 319498.62, ret: "Correto", venc: "2026-12-09" },
+    { d: "2026-12-07", sol: "David Casal", totvs: "701", forn: "GUARDIAN SECURITY LTDA - EPP", prot: "1796656997", comp: "Sim", valor: 366.83, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "David Casal", totvs: "124", forn: "SERVICOM SEGURANCA ELETRONICA E MONITORAMENTO LTDA", prot: "1796657524", comp: "Sim", valor: 195, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "David Casal", totvs: "1538", forn: "NY SOLUCOES EM TECNOLOGIA E SERVICOS LTDA", prot: "1796657912", comp: "Sim", valor: 160, ret: "Correto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "David Casal", totvs: "69", forn: "KELLY ELAINE DA SILVA LTDA", prot: "1796660351", comp: "Sim", valor: 4500, ret: "Incorreto", venc: "2026-12-10" },
+    { d: "2026-12-07", sol: "Amanda Chagas", totvs: "2093", forn: "sefaz minas gerais", prot: "1796668662", comp: "Sim", valor: 476.34, ret: "Correto", venc: "2026-12-08" }
   ];
 
   var RET = ["Correto", "Incorreto", "Sem retorno"];
@@ -2801,7 +2843,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     q: document.getElementById("f-q"),
     count: document.getElementById("f-count"), clear: document.getElementById("f-clear")
   };
-  var DEFAULTS = { from: "2026-06-26", to: "2026-12-03" };
+  var DEFAULTS = { from: "2026-06-26", to: "2026-12-07" };
 
   function fillSelect(el, values) {
     values.forEach(function (v) {
