@@ -437,15 +437,15 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 
     <div class="note">
       <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6v4.2M8 11.2v.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 13/12/2026 23h45. São 2045 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
+      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 15/12/2026 06h00. São 2056 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
     </div>
 
     <div class="filters">
       <div class="ctl range">
         <span class="k">Período</span>
-        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-11" value="2026-06-26">
+        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-12" value="2026-06-26">
         <span class="dash">–</span>
-        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-11" value="2026-12-11">
+        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-12" value="2026-12-12">
       </div>
       <div class="ctl">
         <span class="k">Retorno</span>
@@ -593,7 +593,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 (function () {
   "use strict";
 
-  var TODAY = "2026-12-13";
+  var TODAY = "2026-12-15";
   var ROWS = [
     { d: "2026-06-26", sol: "Diego Albuquerque", totvs: "123456", forn: "", prot: "1782516457", comp: "Sim", valor: 1256, ret: "Incorreto", venc: null },
     { d: "2026-06-30", sol: "Rafaella Rodrigues", totvs: "2222222", forn: "", prot: "1782827638", comp: "Sim", valor: 42556.2, ret: "Correto", venc: null },
@@ -2639,7 +2639,18 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-11", sol: "David Casal", totvs: "594", forn: "CO-SERVICES DO BRASIL SERVICOS COMBINADOS DE", prot: "1797001060", comp: "Sim", valor: 5950, ret: "Correto", venc: "2026-12-24" },
     { d: "2026-12-11", sol: "David Casal", totvs: "593", forn: "GO OFFICES LATAM S/A", prot: "1797001399", comp: "Sim", valor: 53550, ret: "Correto", venc: "2026-12-21" },
     { d: "2026-12-11", sol: "David Casal", totvs: "238", forn: "SALES COMERCIO ATACADISTA E VAREJISTA DE MATERIAL", prot: "1797002000", comp: "Sim", valor: 300, ret: "Correto", venc: "2026-12-15" },
-    { d: "2026-12-11", sol: "Jonathan", totvs: "287", forn: "Digitalnet", prot: "1797002567", comp: "Não", valor: 209.9, ret: "Correto", venc: "2026-12-16" }
+    { d: "2026-12-11", sol: "Jonathan", totvs: "2139", forn: "J & L Empreendimentos LTDA", prot: "1797002211", comp: "Não", valor: 480, ret: "Correto", venc: "2027-01-05" },
+    { d: "2026-12-11", sol: "Jonathan", totvs: "287", forn: "Digitalnet", prot: "1797002567", comp: "Não", valor: 209.9, ret: "Correto", venc: "2026-12-16" },
+    { d: "2026-12-11", sol: "Jonathan", totvs: "275", forn: "Master Internet", prot: "1797003313", comp: "Não", valor: 144.36, ret: "Correto", venc: "2026-12-15" },
+    { d: "2026-12-11", sol: "Jonathan", totvs: "318", forn: "Master Internet", prot: "1797003725", comp: "Não", valor: 148.51, ret: "Correto", venc: "2026-12-20" },
+    { d: "2026-12-11", sol: "Jonathan", totvs: "314", forn: "Master Internet", prot: "1797003823", comp: "Não", valor: 94.57, ret: "Correto", venc: "2026-12-15" },
+    { d: "2026-12-11", sol: "Jonathan", totvs: "356", forn: "Neo energia", prot: "1797003932", comp: "Não", valor: 112.95, ret: "Correto", venc: "2026-12-15" },
+    { d: "2026-12-11", sol: "Jonathan", totvs: "2140", forn: "Super Paleteiras", prot: "1797005395", comp: "Não", valor: 800, ret: "Incorreto", venc: "2026-12-15" },
+    { d: "2026-12-11", sol: "Jonathan", totvs: "293", forn: "Ibi Internet", prot: "1797005964", comp: "Não", valor: 119.9, ret: "Correto", venc: "2026-12-15" },
+    { d: "2026-12-11", sol: "David Casal", totvs: "287", forn: "MAXXNET TELECOMUNICACOES LTDA", prot: "1797012878", comp: "Sim", valor: 119.9, ret: "Correto", venc: "2026-12-16" },
+    { d: "2026-12-11", sol: "David Casal", totvs: "357", forn: "CONECTA", prot: "1797016232", comp: "Sim", valor: 130.56, ret: "Correto", venc: "2026-12-14" },
+    { d: "2026-12-11", sol: "David Casal", totvs: "243", forn: "SERVICO DE AGUA E SANEAMENTO - SAS", prot: "1797016441", comp: "Sim", valor: 39.2, ret: "Correto", venc: "2026-12-14" },
+    { d: "2026-12-12", sol: "Jonathan", totvs: "2148", forn: "Mercado Pago", prot: "1797087333", comp: "Não", valor: 2199.52, ret: "Correto", venc: "2026-12-15" }
   ];
 
   var RET = ["Correto", "Incorreto", "Sem retorno"];
@@ -2935,7 +2946,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     q: document.getElementById("f-q"),
     count: document.getElementById("f-count"), clear: document.getElementById("f-clear")
   };
-  var DEFAULTS = { from: "2026-06-26", to: "2026-12-11" };
+  var DEFAULTS = { from: "2026-06-26", to: "2026-12-12" };
 
   function fillSelect(el, values) {
     values.forEach(function (v) {
