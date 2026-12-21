@@ -437,15 +437,15 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 
     <div class="note">
       <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6v4.2M8 11.2v.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 20/12/2026 18h58. São 2131 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
+      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 21/12/2026 17h29. São 2144 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
     </div>
 
     <div class="filters">
       <div class="ctl range">
         <span class="k">Período</span>
-        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-17" value="2026-06-26">
+        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-21" value="2026-06-26">
         <span class="dash">–</span>
-        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-17" value="2026-12-17">
+        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-21" value="2026-12-21">
       </div>
       <div class="ctl">
         <span class="k">Retorno</span>
@@ -593,7 +593,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 (function () {
   "use strict";
 
-  var TODAY = "2026-12-20";
+  var TODAY = "2026-12-21";
   var ROWS = [
     { d: "2026-06-26", sol: "Diego Albuquerque", totvs: "123456", forn: "", prot: "1782516457", comp: "Sim", valor: 1256, ret: "Incorreto", venc: null },
     { d: "2026-06-30", sol: "Rafaella Rodrigues", totvs: "2222222", forn: "", prot: "1782827638", comp: "Sim", valor: 42556.2, ret: "Correto", venc: null },
@@ -2386,6 +2386,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-11-25", sol: "Jonathan", totvs: "1780", forn: "paxar do Brasil", prot: "1795630335", comp: "Não", valor: 16423.78, ret: "Correto", venc: "2026-12-03" },
     { d: "2026-11-25", sol: "Jonathan", totvs: "1780", forn: "Paxar do Brasil", prot: "1795630457", comp: "Não", valor: 16423.77, ret: "Correto", venc: "2027-01-02" },
     { d: "2026-11-25", sol: "Jonathan", totvs: "1988", forn: "Paxar do Brasil", prot: "1795630558", comp: "Não", valor: 1800, ret: "Correto", venc: "2026-12-11" },
+    { d: "2026-11-25", sol: "Jonathan", totvs: "1989", forn: "Paxar do Brasil", prot: "1795630630", comp: "Não", valor: 3601.24, ret: "Correto", venc: "2026-12-11" },
     { d: "2026-11-25", sol: "David Casal", totvs: "1991", forn: "GO OFFICES LATAM S/A", prot: "1795634062", comp: "Sim", valor: 60, ret: "Correto", venc: "2026-11-30" },
     { d: "2026-11-26", sol: "Milena Alves", totvs: "000327 - (001367)", forn: "EMPRESA DE SANEAMENTO DE MATO GROSSO DO SUL S.A. - SANESUL", prot: "1795671847", comp: "Não", valor: 57.83, ret: "Correto", venc: "2026-11-09" },
     { d: "2026-11-26", sol: "Milena Alves", totvs: "000335 HOKINET", forn: "C. Hoki da Costa & CIA LTDA ME | CNPJ: 19.070.559/0001-16", prot: "1795672177", comp: "Não", valor: 150, ret: "Incorreto", venc: "2026-11-20" },
@@ -2707,6 +2708,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-16", sol: "Amanda Chagas", totvs: "2174", forn: "municipio de maceio", prot: "1797420151", comp: "Sim", valor: 39442.38, ret: "Correto", venc: "2026-12-30" },
     { d: "2026-12-16", sol: "Amanda Chagas", totvs: "2175", forn: "município uberaba", prot: "1797421887", comp: "Sim", valor: 2552.6, ret: "Correto", venc: "2026-12-30" },
     { d: "2026-12-16", sol: "David Casal", totvs: "359", forn: "PVN PROVEDOR DE INTERNET LTDA", prot: "1797426748", comp: "Sim", valor: 132.72, ret: "Correto", venc: "2026-12-19" },
+    { d: "2026-12-16", sol: "Jonathan", totvs: "2198", forn: "MACEDO E COSTA LTDA", prot: "1797427635", comp: "Não", valor: 805, ret: "Correto", venc: "2026-12-21" },
     { d: "2026-12-16", sol: "Jaqueline Tomaz", totvs: "2202", forn: "caixa economica", prot: "1797430867", comp: "Não", valor: 35.98, ret: "Correto", venc: "2026-12-18" },
     { d: "2026-12-16", sol: "Jaqueline Tomaz", totvs: "2204", forn: "caixa economica", prot: "1797431001", comp: "Não", valor: 309.04, ret: "Correto", venc: "2026-12-18" },
     { d: "2026-12-16", sol: "Jaqueline Tomaz", totvs: "2206", forn: "caixa economica", prot: "1797431064", comp: "Não", valor: 814.26, ret: "Correto", venc: "2026-12-18" },
@@ -2725,7 +2727,18 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-17", sol: "Kelly Diniz", totvs: "378", forn: "SAAE - SERVIÇO AUTONOMO DE AGUA, ESGOTO E SANEAMENTO", prot: "1797517176", comp: "Sim", valor: 132.02, ret: "Incorreto", venc: "2026-12-11" },
     { d: "2026-12-17", sol: "Kelly Diniz", totvs: "378", forn: "SAAE", prot: "1797517920", comp: "Não", valor: 132.02, ret: "Incorreto", venc: "2027-12-01" },
     { d: "2026-12-17", sol: "Henrique Guarnieri", totvs: "2227", forn: "FONSECA BRAZ SOCIEDADE DE ADVOGADOS", prot: "1797519442", comp: "Sim", valor: 9723.98, ret: "Correto", venc: "2026-12-18" },
-    { d: "2026-12-17", sol: "Anyelle Martins", totvs: "203", forn: "Cemig Distribuição S.A", prot: "1797531427", comp: "Não", valor: 474.52, ret: "Incorreto", venc: "2027-01-06" }
+    { d: "2026-12-17", sol: "Anyelle Martins", totvs: "203", forn: "Cemig Distribuição S.A", prot: "1797531427", comp: "Não", valor: 474.52, ret: "Incorreto", venc: "2027-01-06" },
+    { d: "2026-12-18", sol: "David Casal", totvs: "594", forn: "CO-SERVICES DO BRASIL SERVICOS COMBINADOS DE APOI", prot: "1797606557", comp: "Sim", valor: 4959.32, ret: "Incorreto", venc: "2026-12-25" },
+    { d: "2026-12-18", sol: "David Casal", totvs: "593", forn: "GO OFFICES LATAM S/A", prot: "1797606685", comp: "Não", valor: 53550, ret: "Incorreto", venc: "2026-12-25" },
+    { d: "2026-12-18", sol: "David Casal", totvs: "220", forn: "CEMIG DISTRIBUICAO S.A", prot: "1797607133", comp: "Sim", valor: 118.62, ret: "Correto", venc: "2026-12-23" },
+    { d: "2026-12-18", sol: "David Casal", totvs: "241", forn: "DEPARTAMENTO MUNICIPAL DE AGUA E ESGOTO", prot: "1797608186", comp: "Sim", valor: 165.49, ret: "Correto", venc: "2026-12-23" },
+    { d: "2026-12-18", sol: "Pamela de Paula", totvs: "762", forn: "Venddor", prot: "1797609661", comp: "Não", valor: 14403.15, ret: "Correto", venc: "2026-12-15" },
+    { d: "2026-12-18", sol: "David Casal", totvs: "2238", forn: "BRASPRESS TRANSPORTES URGENTES LTDA", prot: "1797613763", comp: "Sim", valor: 320.45, ret: "Correto", venc: "2026-12-23" },
+    { d: "2026-12-18", sol: "David Casal", totvs: "2239", forn: "MR MACEIO ROLETES LTDA", prot: "1797615263", comp: "Sim", valor: 4850, ret: "Correto", venc: "2026-12-23" },
+    { d: "2026-12-18", sol: "David Casal", totvs: "231", forn: "ELETROPAULO METROPOLITANA ELETRICIDADE DE SAO PAUL", prot: "1797616248", comp: "Sim", valor: 589.4, ret: "Correto", venc: "2026-12-21" },
+    { d: "2026-12-18", sol: "David Casal", totvs: "2245", forn: "THAINA ALVES CASSANI RIBEIRO", prot: "1797622973", comp: "Sim", valor: 390, ret: "Correto", venc: "2026-12-23" },
+    { d: "2026-12-21", sol: "Keyla Santos", totvs: "2276", forn: "Pensão 2 - JAQUELINE DE PAULA BUENO - ANGEL", prot: "1797869704", comp: "Não", valor: 1132.24, ret: "Correto", venc: "2026-12-21" },
+    { d: "2026-12-21", sol: "Keyla Santos", totvs: "2277", forn: "Pensão 3 - JULIANA OLIPES OLIVEIRA - SCAYLER", prot: "1797869805", comp: "Não", valor: 890.76, ret: "Correto", venc: "2026-12-21" }
   ];
 
   var RET = ["Correto", "Incorreto", "Sem retorno"];
@@ -3021,7 +3034,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     q: document.getElementById("f-q"),
     count: document.getElementById("f-count"), clear: document.getElementById("f-clear")
   };
-  var DEFAULTS = { from: "2026-06-26", to: "2026-12-17" };
+  var DEFAULTS = { from: "2026-06-26", to: "2026-12-21" };
 
   function fillSelect(el, values) {
     values.forEach(function (v) {
