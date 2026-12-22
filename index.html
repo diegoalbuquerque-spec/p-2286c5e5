@@ -437,7 +437,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 
     <div class="note">
       <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6v4.2M8 11.2v.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 21/12/2026 17h29. São 2144 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
+      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 22/12/2026 15h24. São 2168 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
     </div>
 
     <div class="filters">
@@ -593,7 +593,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 (function () {
   "use strict";
 
-  var TODAY = "2026-12-21";
+  var TODAY = "2026-12-22";
   var ROWS = [
     { d: "2026-06-26", sol: "Diego Albuquerque", totvs: "123456", forn: "", prot: "1782516457", comp: "Sim", valor: 1256, ret: "Incorreto", venc: null },
     { d: "2026-06-30", sol: "Rafaella Rodrigues", totvs: "2222222", forn: "", prot: "1782827638", comp: "Sim", valor: 42556.2, ret: "Correto", venc: null },
@@ -2737,8 +2737,32 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-18", sol: "David Casal", totvs: "2239", forn: "MR MACEIO ROLETES LTDA", prot: "1797615263", comp: "Sim", valor: 4850, ret: "Correto", venc: "2026-12-23" },
     { d: "2026-12-18", sol: "David Casal", totvs: "231", forn: "ELETROPAULO METROPOLITANA ELETRICIDADE DE SAO PAUL", prot: "1797616248", comp: "Sim", valor: 589.4, ret: "Correto", venc: "2026-12-21" },
     { d: "2026-12-18", sol: "David Casal", totvs: "2245", forn: "THAINA ALVES CASSANI RIBEIRO", prot: "1797622973", comp: "Sim", valor: 390, ret: "Correto", venc: "2026-12-23" },
+    { d: "2026-12-18", sol: "David Casal", totvs: "2245", forn: "SOMA BH DISTRIBUIDORA DE MATERIAIS LTDA", prot: "1797624202", comp: "Sim", valor: 2720.1, ret: "Correto", venc: "2026-12-23" },
+    { d: "2026-12-21", sol: "Jonathan", totvs: "2233", forn: "Mercado Pago", prot: "1797860083", comp: "Não", valor: 4943.94, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Jonathan", totvs: "2233", forn: "Mercado Pago", prot: "1797860170", comp: "Não", valor: 869.4, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Jonathan", totvs: "2233", forn: "Mercado Pago", prot: "1797860218", comp: "Não", valor: 2119.96, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "David Casal", totvs: "2262", forn: "BRISANET SERVICOS DE TELECOMUNICACOES S.A.", prot: "1797862044", comp: "Não", valor: 123.99, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Jonathan", totvs: "2270", forn: "MC Moveis para escritório e instalações comerciais LTDA", prot: "1797862376", comp: "Não", valor: 1240, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "David Casal", totvs: "1855", forn: "LINK BRASIL NET LTDA", prot: "1797862848", comp: "Sim", valor: 250, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "David Casal", totvs: "722", forn: "SISTEC LOCACOES E SERVICOS LTDA", prot: "1797864562", comp: "Não", valor: 2800, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2272", forn: "SALESFORCE TECNOLOGIA LTDA", prot: "1797865770", comp: "Não", valor: 34209.79, ret: "Correto", venc: "2026-12-22" },
     { d: "2026-12-21", sol: "Keyla Santos", totvs: "2276", forn: "Pensão 2 - JAQUELINE DE PAULA BUENO - ANGEL", prot: "1797869704", comp: "Não", valor: 1132.24, ret: "Correto", venc: "2026-12-21" },
-    { d: "2026-12-21", sol: "Keyla Santos", totvs: "2277", forn: "Pensão 3 - JULIANA OLIPES OLIVEIRA - SCAYLER", prot: "1797869805", comp: "Não", valor: 890.76, ret: "Correto", venc: "2026-12-21" }
+    { d: "2026-12-21", sol: "Keyla Santos", totvs: "2277", forn: "Pensão 3 - JULIANA OLIPES OLIVEIRA - SCAYLER", prot: "1797869805", comp: "Não", valor: 890.76, ret: "Correto", venc: "2026-12-21" },
+    { d: "2026-12-21", sol: "David Casal", totvs: "2283", forn: "SECRETARIA DE ESTADO DE FAZENDA DE MINAS GERAIS", prot: "1797878719", comp: "Sim", valor: 1794.42, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2273", forn: "TOTVS S.A.", prot: "1797881759", comp: "Não", valor: 5282.69, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2287", forn: "TOTVS S.A.", prot: "1797882245", comp: "Não", valor: 2415.2, ret: "Correto", venc: "2026-12-14" },
+    { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2288", forn: "TOTVS S.A.", prot: "1797882391", comp: "Não", valor: 37829.16, ret: "Correto", venc: "2026-12-14" },
+    { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2289", forn: "TOTVS S.A.", prot: "1797882729", comp: "Não", valor: 614.96, ret: "Correto", venc: "2026-12-21" },
+    { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2286", forn: "TOTVS S.A.", prot: "1797883173", comp: "Não", valor: 4526.1, ret: "Correto", venc: "2026-12-14" },
+    { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2284", forn: "TOTVS S.A.", prot: "1797883339", comp: "Não", valor: 515.35, ret: "Correto", venc: "2026-12-14" },
+    { d: "2026-12-21", sol: "Jonathan", totvs: "2290", forn: "Mercado Pago", prot: "1797883449", comp: "Não", valor: 1121.98, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2274", forn: "TOTVS S.A.", prot: "1797883596", comp: "Não", valor: 541.91, ret: "Correto", venc: "2026-12-04" },
+    { d: "2026-12-21", sol: "Jonathan", totvs: "2091", forn: "Mercado pago", prot: "1797883877", comp: "Não", valor: 1627.99, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2292", forn: "TOTVS S.A.", prot: "1797883888", comp: "Não", valor: 5162.22, ret: "Correto", venc: "2026-12-14" },
+    { d: "2026-12-21", sol: "Jonathan", totvs: "2293", forn: "Mercado Pago", prot: "1797884345", comp: "Não", valor: 2392.5, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Jonathan", totvs: "2294", forn: "Mercado Pago", prot: "1797884730", comp: "Não", valor: 1914, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Angel Francischini", totvs: "2295", forn: "RICARDO MANUEL GOMES TECNOLOGIA DA INFORMACAO LTDA - 60.372.300/0001-23", prot: "1797884902", comp: "Não", valor: 4673.04, ret: "Correto", venc: "2026-12-23" },
+    { d: "2026-12-21", sol: "Angel Francischini", totvs: "2297", forn: "M C LOGISTICA INTELIGENTE LTDA - 45.372.816/0001-84", prot: "1797896615", comp: "Não", valor: 489.28, ret: "Correto", venc: "2026-12-23" }
   ];
 
   var RET = ["Correto", "Incorreto", "Sem retorno"];
