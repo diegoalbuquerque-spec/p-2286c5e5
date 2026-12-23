@@ -437,15 +437,15 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 
     <div class="note">
       <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6v4.2M8 11.2v.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 22/12/2026 20h36. São 2168 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
+      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 23/12/2026 15h18. São 2178 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
     </div>
 
     <div class="filters">
       <div class="ctl range">
         <span class="k">Período</span>
-        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-21" value="2026-06-26">
+        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-22" value="2026-06-26">
         <span class="dash">–</span>
-        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-21" value="2026-12-21">
+        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-22" value="2026-12-22">
       </div>
       <div class="ctl">
         <span class="k">Retorno</span>
@@ -593,7 +593,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 (function () {
   "use strict";
 
-  var TODAY = "2026-12-22";
+  var TODAY = "2026-12-23";
   var ROWS = [
     { d: "2026-06-26", sol: "Diego Albuquerque", totvs: "123456", forn: "", prot: "1782516457", comp: "Sim", valor: 1256, ret: "Incorreto", venc: null },
     { d: "2026-06-30", sol: "Rafaella Rodrigues", totvs: "2222222", forn: "", prot: "1782827638", comp: "Sim", valor: 42556.2, ret: "Correto", venc: null },
@@ -2707,6 +2707,10 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-16", sol: "Amanda Chagas", totvs: "2183", forn: "município de caruaru", prot: "1797419966", comp: "Sim", valor: 17019.62, ret: "Correto", venc: "2026-12-30" },
     { d: "2026-12-16", sol: "Amanda Chagas", totvs: "2174", forn: "municipio de maceio", prot: "1797420151", comp: "Sim", valor: 39442.38, ret: "Correto", venc: "2026-12-30" },
     { d: "2026-12-16", sol: "Amanda Chagas", totvs: "2175", forn: "município uberaba", prot: "1797421887", comp: "Sim", valor: 2552.6, ret: "Correto", venc: "2026-12-30" },
+    { d: "2026-12-16", sol: "Amanda Chagas", totvs: "2176", forn: "município de belo horizonte", prot: "1797425269", comp: "Sim", valor: 758.05, ret: "Correto", venc: "2026-12-30" },
+    { d: "2026-12-16", sol: "Amanda Chagas", totvs: "2181", forn: "município de belo horizonte", prot: "1797425592", comp: "Sim", valor: 38780.54, ret: "Correto", venc: "2026-12-30" },
+    { d: "2026-12-16", sol: "Jonathan", totvs: "1937", forn: "Fedrizze Empreendimentos LTDA", prot: "1797425769", comp: "Não", valor: 6500, ret: "Correto", venc: "2026-12-21" },
+    { d: "2026-12-16", sol: "Amanda Chagas", totvs: "2180", forn: "municipio belo horizonte", prot: "1797426240", comp: "Sim", valor: 2952.34, ret: "Correto", venc: "2026-12-30" },
     { d: "2026-12-16", sol: "David Casal", totvs: "359", forn: "PVN PROVEDOR DE INTERNET LTDA", prot: "1797426748", comp: "Sim", valor: 132.72, ret: "Correto", venc: "2026-12-19" },
     { d: "2026-12-16", sol: "Jonathan", totvs: "2198", forn: "MACEDO E COSTA LTDA", prot: "1797427635", comp: "Não", valor: 805, ret: "Correto", venc: "2026-12-21" },
     { d: "2026-12-16", sol: "Jaqueline Tomaz", totvs: "2202", forn: "caixa economica", prot: "1797430867", comp: "Não", valor: 35.98, ret: "Correto", venc: "2026-12-18" },
@@ -2741,10 +2745,12 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-21", sol: "Jonathan", totvs: "2233", forn: "Mercado Pago", prot: "1797860083", comp: "Não", valor: 4943.94, ret: "Correto", venc: "2026-12-24" },
     { d: "2026-12-21", sol: "Jonathan", totvs: "2233", forn: "Mercado Pago", prot: "1797860170", comp: "Não", valor: 869.4, ret: "Correto", venc: "2026-12-24" },
     { d: "2026-12-21", sol: "Jonathan", totvs: "2233", forn: "Mercado Pago", prot: "1797860218", comp: "Não", valor: 2119.96, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "David Casal", totvs: "294", forn: "BRISANET SERVICOS DE TELECOMUNICACOES S.A.", prot: "1797861983", comp: "Sim", valor: 180, ret: "Correto", venc: "2026-12-25" },
     { d: "2026-12-21", sol: "David Casal", totvs: "2262", forn: "BRISANET SERVICOS DE TELECOMUNICACOES S.A.", prot: "1797862044", comp: "Não", valor: 123.99, ret: "Correto", venc: "2026-12-24" },
     { d: "2026-12-21", sol: "Jonathan", totvs: "2270", forn: "MC Moveis para escritório e instalações comerciais LTDA", prot: "1797862376", comp: "Não", valor: 1240, ret: "Correto", venc: "2026-12-24" },
     { d: "2026-12-21", sol: "David Casal", totvs: "1855", forn: "LINK BRASIL NET LTDA", prot: "1797862848", comp: "Sim", valor: 250, ret: "Correto", venc: "2026-12-24" },
     { d: "2026-12-21", sol: "David Casal", totvs: "722", forn: "SISTEC LOCACOES E SERVICOS LTDA", prot: "1797864562", comp: "Não", valor: 2800, ret: "Correto", venc: "2026-12-24" },
+    { d: "2026-12-21", sol: "Vitor Miranda", totvs: "2212", forn: "FRETEBRAS", prot: "1797865247", comp: "Não", valor: 2500, ret: "Correto", venc: "2026-12-25" },
     { d: "2026-12-21", sol: "Márcio Seixas", totvs: "2272", forn: "SALESFORCE TECNOLOGIA LTDA", prot: "1797865770", comp: "Não", valor: 34209.79, ret: "Correto", venc: "2026-12-22" },
     { d: "2026-12-21", sol: "Keyla Santos", totvs: "2276", forn: "Pensão 2 - JAQUELINE DE PAULA BUENO - ANGEL", prot: "1797869704", comp: "Não", valor: 1132.24, ret: "Correto", venc: "2026-12-21" },
     { d: "2026-12-21", sol: "Keyla Santos", totvs: "2277", forn: "Pensão 3 - JULIANA OLIPES OLIVEIRA - SCAYLER", prot: "1797869805", comp: "Não", valor: 890.76, ret: "Correto", venc: "2026-12-21" },
@@ -2762,7 +2768,11 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-21", sol: "Jonathan", totvs: "2293", forn: "Mercado Pago", prot: "1797884345", comp: "Não", valor: 2392.5, ret: "Correto", venc: "2026-12-24" },
     { d: "2026-12-21", sol: "Jonathan", totvs: "2294", forn: "Mercado Pago", prot: "1797884730", comp: "Não", valor: 1914, ret: "Correto", venc: "2026-12-24" },
     { d: "2026-12-21", sol: "Angel Francischini", totvs: "2295", forn: "RICARDO MANUEL GOMES TECNOLOGIA DA INFORMACAO LTDA - 60.372.300/0001-23", prot: "1797884902", comp: "Não", valor: 4673.04, ret: "Correto", venc: "2026-12-23" },
-    { d: "2026-12-21", sol: "Angel Francischini", totvs: "2297", forn: "M C LOGISTICA INTELIGENTE LTDA - 45.372.816/0001-84", prot: "1797896615", comp: "Não", valor: 489.28, ret: "Correto", venc: "2026-12-23" }
+    { d: "2026-12-21", sol: "Angel Francischini", totvs: "2297", forn: "M C LOGISTICA INTELIGENTE LTDA - 45.372.816/0001-84", prot: "1797896615", comp: "Não", valor: 489.28, ret: "Correto", venc: "2026-12-23" },
+    { d: "2026-12-22", sol: "Jonathan", totvs: "291", forn: "Algar Telecom", prot: "1797948014", comp: "Não", valor: 318.35, ret: "Correto", venc: "2026-12-28" },
+    { d: "2026-12-22", sol: "Jonathan", totvs: "291", forn: "Algar Telecom", prot: "1797948175", comp: "Não", valor: 228.62, ret: "Correto", venc: "2026-12-28" },
+    { d: "2026-12-22", sol: "Jonathan", totvs: "288", forn: "Algar Telecom", prot: "1797948259", comp: "Não", valor: 129.55, ret: "Correto", venc: "2026-12-28" },
+    { d: "2026-12-22", sol: "Jonathan", totvs: "2306", forn: "Robson dos Santos Barbosa", prot: "1797950699", comp: "Não", valor: 4000, ret: "Correto", venc: "2026-12-30" }
   ];
 
   var RET = ["Correto", "Incorreto", "Sem retorno"];
@@ -3058,7 +3068,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     q: document.getElementById("f-q"),
     count: document.getElementById("f-count"), clear: document.getElementById("f-clear")
   };
-  var DEFAULTS = { from: "2026-06-26", to: "2026-12-21" };
+  var DEFAULTS = { from: "2026-06-26", to: "2026-12-22" };
 
   function fillSelect(el, values) {
     values.forEach(function (v) {
