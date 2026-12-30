@@ -437,15 +437,15 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 
     <div class="note">
       <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6v4.2M8 11.2v.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 29/12/2026 16h17. São 2240 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
+      <div><b>Dados reais</b> da planilha <span class="mono">Envio de NF e Documentos</span>, lidos em 30/12/2026 20h19. São 2246 envios desde 26/06/2026 (12 linhas de teste ficaram de fora). Os filtros abaixo recalculam a página inteira.</div>
     </div>
 
     <div class="filters">
       <div class="ctl range">
         <span class="k">Período</span>
-        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-29" value="2026-06-26">
+        <input type="date" id="f-from" aria-label="Data inicial" min="2026-06-26" max="2026-12-30" value="2026-06-26">
         <span class="dash">–</span>
-        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-29" value="2026-12-29">
+        <input type="date" id="f-to" aria-label="Data final" min="2026-06-26" max="2026-12-30" value="2026-12-30">
       </div>
       <div class="ctl">
         <span class="k">Retorno</span>
@@ -593,7 +593,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
 (function () {
   "use strict";
 
-  var TODAY = "2026-12-29";
+  var TODAY = "2026-12-30";
   var ROWS = [
     { d: "2026-06-26", sol: "Diego Albuquerque", totvs: "123456", forn: "", prot: "1782516457", comp: "Sim", valor: 1256, ret: "Incorreto", venc: null },
     { d: "2026-06-30", sol: "Rafaella Rodrigues", totvs: "2222222", forn: "", prot: "1782827638", comp: "Sim", valor: 42556.2, ret: "Correto", venc: null },
@@ -2813,6 +2813,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-23", sol: "Keyla Santos", totvs: "2352", forn: "UBER DO BRASIL TECNOLOGIA", prot: "1798052168", comp: "Não", valor: 9198.35, ret: "Correto", venc: "2027-01-05" },
     { d: "2026-12-23", sol: "David Casal", totvs: "2322", forn: "ALL ASSESSORIA EMPRESARIAL E ADMINISTRATIVA LTDA", prot: "1798052445", comp: "Sim", valor: 36278.67, ret: "Correto", venc: "2027-01-01" },
     { d: "2026-12-23", sol: "Keyla Santos", totvs: "2353", forn: "GYMPASS/WELLHUB", prot: "1798052469", comp: "Não", valor: 2540.71, ret: "Correto", venc: "2026-12-31" },
+    { d: "2026-12-23", sol: "Keyla Santos", totvs: "2356", forn: "CONTROLID IND", prot: "1798052720", comp: "Não", valor: 8716.49, ret: "Incorreto", venc: "2026-12-30" },
     { d: "2026-12-23", sol: "Keyla Santos", totvs: "2358", forn: "VIA DE ACESSO", prot: "1798053017", comp: "Não", valor: 442, ret: "Correto", venc: "2027-01-04" },
     { d: "2026-12-23", sol: "Keyla Santos", totvs: "2359", forn: "FUNDACAO CDL", prot: "1798053192", comp: "Não", valor: 2688.07, ret: "Correto", venc: "2027-01-20" },
     { d: "2026-12-23", sol: "Keyla Santos", totvs: "2360", forn: "ONFLY TECNOLOGIA", prot: "1798053877", comp: "Não", valor: 6013.26, ret: "Correto", venc: "2027-01-04" },
@@ -2830,11 +2831,16 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     { d: "2026-12-28", sol: "Jaqueline Tomaz", totvs: "2387", forn: "CAIXA ECONOMICA FEDERAL", prot: "1798479915", comp: "Não", valor: 74.89, ret: "Correto", venc: "2026-12-29" },
     { d: "2026-12-28", sol: "Angel Francischini", totvs: "2376", forn: "GABRIELVINICIUSSOARESGOMES - 53.445.212/0001-49", prot: "1798483208", comp: "Não", valor: 1250, ret: "Correto", venc: "2026-12-30" },
     { d: "2026-12-28", sol: "David Casal", totvs: "2394", forn: "RV NET TELECOMUNICACOES LTDA", prot: "1798484396", comp: "Não", valor: 60.23, ret: "Correto", venc: "2026-12-31" },
+    { d: "2026-12-28", sol: "Anyelle Martins", totvs: "1444", forn: "Aguas de Governador Valadares SPE S.A", prot: "1798488520", comp: "Sim", valor: 175.77, ret: "Correto", venc: "2027-01-04" },
+    { d: "2026-12-28", sol: "Anyelle Martins", totvs: "1444", forn: "Aguas de Governador Valadares SPE S.A", prot: "1798488866", comp: "Sim", valor: 158.67, ret: "Correto", venc: "2027-01-04" },
     { d: "2026-12-28", sol: "Jaqueline Tomaz", totvs: "2403", forn: "caixa economoca federal", prot: "1798489768", comp: "Não", valor: 1123.52, ret: "Correto", venc: "2026-12-30" },
     { d: "2026-12-28", sol: "Jaqueline Tomaz", totvs: "2405", forn: "caixa economica federal", prot: "1798489835", comp: "Não", valor: 916.98, ret: "Correto", venc: "2026-12-29" },
     { d: "2026-12-28", sol: "Keyla Santos", totvs: "2399", forn: "PENSÃO JULIANA OLIPES OLIVEIRA - SCAYLER", prot: "1798490792", comp: "Não", valor: 602.32, ret: "Correto", venc: "2026-12-30" },
     { d: "2026-12-28", sol: "Angel Francischini", totvs: "2401", forn: "RICARDO MANUEL GOMES TECNOLOGIA DA INFORMACAO LTDA - 60.372.300/0001-23", prot: "1798495125", comp: "Não", valor: 3261.62, ret: "Correto", venc: "2026-12-30" },
-    { d: "2026-12-29", sol: "Angel Francischini", totvs: "2406", forn: "M C LOGISTICA INTELIGENTE LTDA - 45.372.816/0001-84", prot: "1798544427", comp: "Não", valor: 363.39, ret: "Correto", venc: "2026-12-30" }
+    { d: "2026-12-29", sol: "Angel Francischini", totvs: "2406", forn: "M C LOGISTICA INTELIGENTE LTDA - 45.372.816/0001-84", prot: "1798544427", comp: "Não", valor: 363.39, ret: "Correto", venc: "2026-12-30" },
+    { d: "2026-12-29", sol: "Jonathan", totvs: "2422", forn: "Julio CEsar", prot: "1798572120", comp: "Não", valor: 520, ret: "Incorreto", venc: "2027-01-04" },
+    { d: "2026-12-30", sol: "Keyla Santos", totvs: "2429", forn: "Pensão 2 - JAQUELINE DE PAULA BUENO - ANGEL", prot: "1798659697", comp: "Não", valor: 1132.99, ret: "Correto", venc: "2027-01-04" },
+    { d: "2026-12-30", sol: "Keyla Santos", totvs: "2430", forn: "Pensão 3 - JULIANA OLIPES OLIVEIRA - SCAYLER", prot: "1798659832", comp: "Não", valor: 892.68, ret: "Correto", venc: "2027-01-04" }
   ];
 
   var RET = ["Correto", "Incorreto", "Sem retorno"];
@@ -3130,7 +3136,7 @@ table th[data-ord="desc"]::after{ content:"\25BC"; }
     q: document.getElementById("f-q"),
     count: document.getElementById("f-count"), clear: document.getElementById("f-clear")
   };
-  var DEFAULTS = { from: "2026-06-26", to: "2026-12-29" };
+  var DEFAULTS = { from: "2026-06-26", to: "2026-12-30" };
 
   function fillSelect(el, values) {
     values.forEach(function (v) {
